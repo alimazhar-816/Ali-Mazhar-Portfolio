@@ -6,6 +6,13 @@ let assignments = [
         title: "Airbnb Homepage Replica",
         description: "A homepage replica using HTML, CSS Grid, Flexbox and Hover Effects.",
         link: "assignments/Assignment NO 12/index.html"
+    },
+
+    {
+        number: 13,
+        title: "CauseHouse Homepage Replica",
+        description: "A homepage replica using CSS Grid, Flexbox, Pseudo-classes, Pseudo-elements, Font Awesome and Google Fonts.",
+        link: "assignments/Assignment NO 13/index.html"
     }
 
 ];
