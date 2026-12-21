@@ -1,16 +1,12 @@
 
 let assignments = [
 
-    // Add your assignments here
-
-    // Example:
-
-    // {
-    //     number: 1,
-    //     title: "Assignment No. 1",
-    //     description: "My first HTML and CSS assignment.",
-    //     link: "assignments/assignment-1/index.html"
-    // }
+    {
+        number: 12,
+        title: "Airbnb Homepage Replica",
+        description: "A homepage replica using HTML, CSS Grid, Flexbox and Hover Effects.",
+        link: "assignments/Assignment NO 12/index.html"
+    }
 
 ];
 
