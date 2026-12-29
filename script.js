@@ -16,10 +16,18 @@ let assignments = [
     },
 
     {
+       {
+    number: 14,
+    title: "CauseHouse Responsive Website",
+    description: "A responsive website using HTML, CSS and Media Queries for Desktop, Tablet and Mobile.",
+    link: "Assignments/Assignment NO 14/index.html"
+},
+
+    {
         number: 15,
         title: "Boston Globe Responsive Website Replica",
         description: "A responsive website replica using various CSS concepts.",
-        link: "Assignments/Assignment no 15/index.html"
+        link: "Assignments/Assignment NO 15/index.html"
     }
 
 ];
