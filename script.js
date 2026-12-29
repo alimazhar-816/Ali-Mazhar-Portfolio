@@ -13,6 +13,13 @@ let assignments = [
         title: "CauseHouse Homepage Replica",
         description: "A homepage replica using CSS Grid, Flexbox, Pseudo-classes, Pseudo-elements, Font Awesome and Google Fonts.",
         link: "Assignments/Assignment NO 13/index.html"
+    },
+
+    {
+        number: 15,
+        title: "Boston Globe Responsive Website Replica",
+        description: "A responsive website replica using various CSS concepts.",
+        link: "Assignments/Assignment no 15/index.html"
     }
 
 ];
