@@ -16,12 +16,11 @@ let assignments = [
     },
 
     {
-       {
-    number: 14,
-    title: "CauseHouse Responsive Website",
-    description: "A responsive website using HTML, CSS and Media Queries for Desktop, Tablet and Mobile.",
-    link: "Assignments/Assignment NO 14/index.html"
-},
+        number: 14,
+        title: "CauseHouse Responsive Website",
+        description: "A responsive website using HTML, CSS and Media Queries for Desktop, Tablet and Mobile.",
+        link: "Assignments/Assignment NO 14/index.html"
+    },
 
     {
         number: 15,
@@ -32,22 +31,18 @@ let assignments = [
 
 ];
 
-let assignmentList = document.getElementById("assignmentList");
+document.addEventListener("DOMContentLoaded", function () {
 
-if (assignments.length === 0) {
+    let assignmentList = document.getElementById("assignmentList");
 
-    assignmentList.innerHTML = `
-        <p class="empty-message">
-            My assignments will be added here soon.
-            Please check back later!
-        </p>
-    `;
+    if (!assignmentList) {
+        console.error("assignmentList element not found in HTML.");
+        return;
+    }
 
-} else {
+    assignmentList.innerHTML = assignments.map(function (item) {
 
-    assignments.forEach(function(item) {
-
-        assignmentList.innerHTML += `
+        return `
             <div class="assignment-card">
 
                 <p class="assignment-number">
@@ -60,13 +55,14 @@ if (assignments.length === 0) {
 
                 <a class="assignment-button"
                    href="${item.link}"
-                   target="_blank">
+                   target="_blank"
+                   rel="noopener noreferrer">
                     View Output
                 </a>
 
             </div>
         `;
 
-    });
+    }).join("");
 
-}
+});
